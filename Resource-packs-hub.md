@@ -27,7 +27,7 @@
 
 - [OSRS-Grey theme](https://github.com/melkypie/resource-packs/tree/pack-osrs-dark-light) ([Download](https://github.com/melkypie/resource-packs/archive/pack-osrs-dark-light.zip)) by Noedel
 
-<img src="https://camo.githubusercontent.com/aaea20c13374be647e8fa546b8653957c5e63d07/68747470733a2f2f692e696d6775722e636f6d2f374d636b5a30692e706e67" width="765"><br/>
+<img src="https://camo.githubusercontent.com/4f87429302dbbece977b2ce7348a3f86d60044b3/68747470733a2f2f692e696d6775722e636f6d2f505639585579642e706e67" width="765"><br/>
 
 - [Sand casino](https://github.com/melkypie/resource-packs/tree/pack-sand-casino) ([Download](https://github.com/melkypie/resource-packs/archive/pack-sand-casino.zip)) by [psyda](https://github.com/melkypie/resource-packs/commits?author=Psyda)
 
