@@ -40,3 +40,39 @@
 - [PrincessLite](https://github.com/melkypie/resource-packs/tree/pack-princess-lite) ([Download](https://github.com/melkypie/resource-packs/archive/pack-princess-lite.zip)) by Princess dps
 
 <img src="https://user-images.githubusercontent.com/5113962/86652015-b2bae000-bfec-11ea-89c5-3090ffa03d12.png" width="765"><br/>
+
+- [Reaper](https://github.com/melkypie/resource-packs/tree/pack-reaper) ([Download](https://github.com/melkypie/resource-packs/archive/pack-reaper.zip)) by EXpoZuR
+
+<img src="https://user-images.githubusercontent.com/59267695/87589012-95ec6f80-c6b2-11ea-92a4-2ff79dc2e99e.jpg" width="765"><br/>
+
+- [Dark Side of Gilenor](https://github.com/melkypie/resource-packs/tree/pack-dark-side) ([Download](https://github.com/melkypie/resource-packs/archive/pack-dark-side.zip)) by Axdrew
+
+<img src="https://user-images.githubusercontent.com/5113962/87224956-08e3a680-c392-11ea-8485-da232eff6fb0.png" width="765"><br/>
+
+- [Dragonframe](https://github.com/melkypie/resource-packs/tree/pack-dragonframe) ([Download](https://github.com/melkypie/resource-packs/archive/pack-dragonframe.zip)) by Ripvayne
+
+<img src="https://user-images.githubusercontent.com/5113962/89739820-8af7e580-da8c-11ea-9a6d-3b2fcda134e4.png" width="765"><br/>
+
+- [Dark theme (Spacenation edition)](https://github.com/melkypie/resource-packs/tree/pack-osrs-dark-spacenation) ([Download](https://github.com/melkypie/resource-packs/archive/pack-osrs-dark-spacenation.zip)) by Levy
+
+<img src="https://camo.githubusercontent.com/6fb088a30e88d8df794eb5cd4a13075d0ef95144/68747470733a2f2f692e696d6775722e636f6d2f54796b6d4838612e706e67" width="765"><br/>
+
+- [Pink Vanilla](https://github.com/melkypie/resource-packs/tree/pack-pinkvanilla) ([Download](https://github.com/melkypie/resource-packs/archive/pack-pinkvanilla.zip)) by SnowMonarch
+
+<img src="https://user-images.githubusercontent.com/52884391/88449294-92d54a00-ce3d-11ea-8df4-37ece42c3872.PNG" width="765"><br/>
+
+- [Twisted theme](https://github.com/melkypie/resource-packs/tree/pack-twisted-theme) ([Download](https://github.com/melkypie/resource-packs/archive/pack-twisted-theme.zip)) by 100k
+
+<img src="https://user-images.githubusercontent.com/5113962/88229969-4a216380-cc7a-11ea-8783-b9f987f89cdd.png" width="765"><br/>
+
+- [Twisted theme](https://github.com/melkypie/resource-packs/tree/pack-twisted-theme) ([Download](https://github.com/melkypie/resource-packs/archive/pack-twisted-theme.zip)) by 100k
+
+<img src="https://user-images.githubusercontent.com/5113962/88229969-4a216380-cc7a-11ea-8783-b9f987f89cdd.png" width="765"><br/>
+
+- [2010 Legacy](https://github.com/melkypie/resource-packs/tree/pack-2010-legacy) ([Download](https://github.com/melkypie/resource-packs/archive/pack-2010-legacy.zip)) by [Shredit](https://github.com/ShreditRS)
+
+<img src="https://camo.githubusercontent.com/e3e08d7e3004b4b8324eb7cb5a74579fb976a615/68747470733a2f2f692e696d6775722e636f6d2f383478584745352e706e67" width="765"><br/>
+
+- [RedBlack&Vanilla](https://github.com/melkypie/resource-packs/tree/pack-redblackvanilla) ([Download](https://github.com/melkypie/resource-packs/archive/pack-redblackvanilla.zip)) by j8
+
+<img src="https://user-images.githubusercontent.com/5113962/89739959-b9c28b80-da8d-11ea-9db6-fde4f621efa1.png" width="765"><br/>
