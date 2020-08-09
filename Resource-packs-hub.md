@@ -65,10 +65,6 @@
 
 <img src="https://user-images.githubusercontent.com/5113962/88229969-4a216380-cc7a-11ea-8783-b9f987f89cdd.png" width="765"><br/>
 
-- [Twisted theme](https://github.com/melkypie/resource-packs/tree/pack-twisted-theme) ([Download](https://github.com/melkypie/resource-packs/archive/pack-twisted-theme.zip)) by 100k
-
-<img src="https://user-images.githubusercontent.com/5113962/88229969-4a216380-cc7a-11ea-8783-b9f987f89cdd.png" width="765"><br/>
-
 - [2010 Legacy](https://github.com/melkypie/resource-packs/tree/pack-2010-legacy) ([Download](https://github.com/melkypie/resource-packs/archive/pack-2010-legacy.zip)) by [Shredit](https://github.com/ShreditRS)
 
 <img src="https://camo.githubusercontent.com/e3e08d7e3004b4b8324eb7cb5a74579fb976a615/68747470733a2f2f692e696d6775722e636f6d2f383478584745352e706e67" width="765"><br/>
