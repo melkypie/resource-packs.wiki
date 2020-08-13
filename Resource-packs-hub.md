@@ -72,3 +72,7 @@
 - [RedBlack&Vanilla](https://github.com/melkypie/resource-packs/tree/pack-redblackvanilla) ([Download](https://github.com/melkypie/resource-packs/archive/pack-redblackvanilla.zip)) by j8
 
 <img src="https://user-images.githubusercontent.com/5113962/89739959-b9c28b80-da8d-11ea-9db6-fde4f621efa1.png" width="765"><br/>
+
+- [Photophobia](https://github.com/melkypie/resource-packs/tree/pack-photophobia) ([Download](https://github.com/melkypie/resource-packs/archive/pack-photophobia.zip)) by Esta
+
+<img src="https://camo.githubusercontent.com/1c0e1b45f0a0596de3e34b44c950c72bab59639b/68747470733a2f2f692e696d6775722e636f6d2f4e414c554e70792e706e67" width="765"><br/>
