@@ -76,3 +76,35 @@
 - [Photophobia](https://github.com/melkypie/resource-packs/tree/pack-photophobia) ([Download](https://github.com/melkypie/resource-packs/archive/pack-photophobia.zip)) by Esta
 
 <img src="https://camo.githubusercontent.com/1c0e1b45f0a0596de3e34b44c950c72bab59639b/68747470733a2f2f692e696d6775722e636f6d2f4e414c554e70792e706e67" width="765"><br/>
+
+- [Reaper Chroma](https://github.com/melkypie/resource-packs/tree/pack-reaper-chroma) ([Download](https://github.com/melkypie/resource-packs/archive/pack-reaper-chroma.zip)) by EXpoZuR
+
+<img src="https://camo.githubusercontent.com/f7c89cbb5b65516d32d1727d8e8a371b7415e0ef1dd5509f689ea0d317665d74/68747470733a2f2f692e696d6775722e636f6d2f76393878577a522e6a7067" width="765"><br/>
+
+- [Nord](https://github.com/melkypie/resource-packs/tree/pack-nord) ([Download](https://github.com/melkypie/resource-packs/archive/pack-nord.zip)) by sgfost
+
+<img src="https://raw.githubusercontent.com/sgfost/runelite-textures/master/nord/resizable.png" width="765"><br/>
+
+- [CRAZED](https://github.com/melkypie/resource-packs/tree/pack-crazed) ([Download](https://github.com/melkypie/resource-packs/archive/pack-crazed.zip)) by SPCCKZ
+
+<img src="https://camo.githubusercontent.com/7fa8a53f45eff5e9ba86bbc659a262637a3d91704c555d737d7f68e17a787d60/687474703a2f2f75736572696d616765732d616b6d2e696d76752e636f6d2f75736572646174612f33382f33392f35392f38392f75736572706963732f536e61705f7a65737543697247797a313237353137343039362e706e67" width="765"><br/>
+
+- [Pixelscape (g)](https://github.com/melkypie/resource-packs/tree/pack-pixelscape) ([Download](https://github.com/melkypie/resource-packs/archive/pack-pixelscape.zip)) by f2p Ello
+
+<img src="https://camo.githubusercontent.com/4daaca01f9f40863541b13e550502ede2b1599ad192292012fbf6312f05c7d62/68747470733a2f2f692e696d6775722e636f6d2f54654d794e35722e706e67" width="765"><br/>
+
+- [Pixelscape](https://github.com/melkypie/resource-packs/tree/pack-pixelscape-regular) ([Download](https://github.com/melkypie/resource-packs/archive/pack-pixelscape-regular.zip)) by f2p Ello
+
+<img src="https://camo.githubusercontent.com/0aa9fa15a8aef49fdc921668f290b34ce7635db5a72ff262ece7d383ea3348d2/68747470733a2f2f692e696d6775722e636f6d2f306b566c41654b2e706e67" width="765"><br/>
+
+- [Brown Theme](https://github.com/melkypie/resource-packs/tree/pack-high-detail) ([Download](https://github.com/melkypie/resource-packs/archive/pack-high-detail.zip)) by 6cythe
+
+<img src="https://camo.githubusercontent.com/c7fa2b9331e84881696d70459122573282f09a4a8970ae55873f0a376bde68d2/68747470733a2f2f692e696d6775722e636f6d2f694155787a68612e706e67" width="765"><br/>
+
+- [Kalapeno's Purple](https://github.com/melkypie/resource-packs/tree/pack-k-purple) ([Download](https://github.com/melkypie/resource-packs/archive/pack-k-purple.zip)) by Kalapeno
+
+<img src="https://camo.githubusercontent.com/c7e3f375473d63d5d9265d64b7d9293af3145c6d1782bbd145f7c7baf13ad7c6/68747470733a2f2f692e696d6775722e636f6d2f46515a48714a6d2e706e67" width="765"><br/>
+
+- [2011 gold](https://github.com/melkypie/resource-packs/tree/pack-2011-gold) ([Download](https://github.com/melkypie/resource-packs/archive/pack-2011-gold.zip)) by Manpaint
+
+<img src="https://camo.githubusercontent.com/7d3bedc856530331367c03c56fc000a500e6ca28b0c262fb466515a8980b9d22/68747470733a2f2f692e696d6775722e636f6d2f394574495147792e706e67" width="765"><br/>
