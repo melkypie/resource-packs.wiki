@@ -13,6 +13,10 @@
 
 <img src="https://user-images.githubusercontent.com/5113962/85879312-cee7a180-b7e2-11ea-8fad-bbee04a7d470.png" width="765"><br/>
 
+- [Purple](https://github.com/melkypie/resource-packs/tree/pack-purple) ([Download](https://github.com/melkypie/resource-packs/archive/pack-purple.zip)) by BasVonSpace
+
+<img src="https://camo.githubusercontent.com/5ae42ad6e34cf277b124760f01b3c75bc73d3643c075d5318e005ea4568c1c88/68747470733a2f2f692e6962622e636f2f643270583379682f73637265656e322e706e67" width="765"><br/>
+
 - Dark [Fixed](https://github.com/melkypie/resource-packs/tree/pack-dark-fixed) ([Download](https://github.com/melkypie/resource-packs/archive/pack-dark-fixed.zip)) [Resizable](https://github.com/melkypie/resource-packs/archive/pack-dark.zip) ([Download](https://github.com/melkypie/resource-packs/archive/pack-dark.zip)) by [Nan0bit](https://github.com/Nan0bit)
 
 <img src="https://user-images.githubusercontent.com/5113962/83461470-85b96180-a471-11ea-8a54-3469cd3acbca.png" width="765"><br/>
