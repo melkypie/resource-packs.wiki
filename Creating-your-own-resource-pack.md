@@ -1,4 +1,4 @@
-1. Download the sample-vanilla or any other [resource pack](https://github.com/melkypie/resource-packs/wiki/Resource-packs-hub) you want to modify
+1. Download the [sample-vanilla](https://github.com/melkypie/resource-packs/archive/sample-vanilla.zip) or any other [resource pack](https://github.com/melkypie/resource-packs/wiki/Resource-packs-hub) you want to modify
 2. Edit the images while keeping the image sizes, folder and file structure the same.  
 **DO NOT PUT OR EDIT YOUR RESOURCE PACK INSIDE .runelite/resource-packs-repository OR IT WILL GET DELETED.**
 3. To apply it follow the guide on [[Using a custom pack (not from the hub)]]
