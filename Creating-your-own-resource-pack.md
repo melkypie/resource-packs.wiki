@@ -29,7 +29,7 @@ Yes you can freely delete any of the sprites or their folders. In fact it is bes
 
 The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and ask me about it.
 
-If you do not want to use discord, you can submit an issue pn the repo to create a branch to which you can make a pull request for your resource pack.
+If you do not want to use discord, you can submit an issue to the repo to create a branch to which you can make a pull request for your resource pack.
 
 ## Why can this X sprite not be changed?
 
