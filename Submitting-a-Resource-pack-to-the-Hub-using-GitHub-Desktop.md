@@ -1,6 +1,6 @@
 # Submitting your pack to resource packs hub
 ### Prerequisites
- - Your pack must be around 5-10% original. If your pack doesn't satisfy the below conditions you are still free to share the pack (as a .zip) in #creations on Discord.
+ - Your pack must be around 5-10% original. If your pack doesn't satisfy the below conditions you are still free to share the pack (as a .zip) in #creations on [discord](https://discord.com/invite/DsDhUz4NNN).
 	 - ✅Original colour scheme (not just another dark mode pack with some changed colour accents, but we will accept packs that are well-made recolours of the vanilla pack e.g. like Dark Vanilla or Pink Vanilla)
 	 - ✅Original skill icons
 	 - ✅Original tab stone icons
