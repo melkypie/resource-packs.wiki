@@ -1,9 +1,16 @@
 # Submitting your pack to resource packs hub
 ### Prerequisites
- - Your pack must be around 5-10% original (we don't accept packs that are just mix of other packs that are already available)
+ - Your pack must be around 5-10% original. If your pack doesn't satisfy the below conditions you are still free to share the pack (as a .zip) in #creations on Discord.
+	 - ✅Original colour scheme (not just another dark mode pack with some changed colour accents, but we will accept packs that are well-done recolours of the vanilla pack, like Dark Vanilla or Pink Vanilla)
+	 - ✅Original skill icons
+	 - ✅Original tab stone icons
+	 - ✅Original Gameframe style (like Pixelscape)
+	 - 🚫Just the chatbox or inventory background changed (i.e. your pack contains a few files)
+	 - 🚫Packs that are just mix of other packs that are already available
  - If you have taken any assets from other packs, please make sure the pack creator is fine with you using them in your pack.
  - Your pack should not contain any sprites that are not modified or any other files that are not required for the pack to work.
  - Know how to use git
+
 ### Steps
 1. Fill out your `pack.properties` file and place it in the root folder (the folder which contains all your folders to sprites)
     <details>
