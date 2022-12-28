@@ -6,7 +6,7 @@
 	 - ✅Original tab stone icons
 	 - ✅Original Gameframe style (like Pixelscape)
 	 - 🚫Just the chatbox or inventory background changed (i.e. your pack contains a few files)
-	 - 🚫Packs that are just mix of other packs that are already available
+	 - 🚫Packs that are just a mix of other packs that are already available
  - If you have taken any assets from other packs, please make sure the pack creator is fine with you using them in your pack.
  - Your pack should not contain any sprites that are not modified or any other files that are not required for the pack to work.
  - Know how to use git
