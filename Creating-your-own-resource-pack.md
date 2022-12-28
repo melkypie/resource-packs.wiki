@@ -27,7 +27,7 @@ Yes you can freely delete any of the sprites or their folders. In fact it is bes
 
 ## How do I submit my pack to the resource packs hub?
 
-The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and ask me about it.
+The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and ask me about it. Check pinned messages in #creation.
 
 If you do not want to use discord, you can submit an issue to the repo to create a branch to which you can make a pull request for your resource pack.
 
