@@ -29,7 +29,7 @@ Yes you can freely delete any of the sprites or their folders. In fact it is bes
 
 The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and ask me about it. Check pinned messages in #creation.
 
-If you do not want to use discord, you can submit an issue to the repo to create a branch to which you can make a pull request for your resource pack.
+If you do not want to use discord, you can submit an issue to the repo to create a branch to which you can make a pull request for your resource pack. Check [the wiki's guide on how to do so.](https://github.com/melkypie/resource-packs/wiki/Submitting-a-Resource-pack-to-the-Hub-using-GitHub-Desktop)
 
 ## Why can this X sprite not be changed?
 
