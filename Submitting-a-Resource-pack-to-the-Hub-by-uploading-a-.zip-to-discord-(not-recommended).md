@@ -14,12 +14,13 @@
  - Have PeaZip, 7Zip or WinRar installed
 
 ### Steps
+>⚠️ Please DO NOT neglect these first three steps. More often than not, new pack creators leave these details unchanged from the pack they yoinked and we have to manually change them. You can edit the pack.properties, color.properties and README.md in any text editor like Notepad or VS Code.
 1. Fill out your `pack.properties` file and place it in the root folder (the folder which contains all your folders to sprites)
     <details>
         <summary>pack.properties</summary>
 
     - `displayName` - this is a human friendly name of your pack, that will be visible in the hub
-    - `compatibleVersion` - version of plugin your pack is compatible with (this was its inteded use but we will accept the pack if you want to just use this as your own versioning system)
+    - `compatibleVersion` - version of plugin your pack is compatible with (this was its intended use but we will accept the pack if you want to just use this as your own versioning system)
     - `author` - name of the pack creator
     - `tags` - these will be used when people search for packs to display your pack (your pack's name is already a tag, so no need to add it here)
 
@@ -32,9 +33,9 @@
     ```
     </details>
 2. Make an `icon.png` file (dimensions are 224x147) in root folder.
-3. Make a `README.md` file in root folder (this file uses Markdown format to display text, the file will be visible when people click the (?) on your pack). This file should contain more in-depth information about your pack and some larger sized screenshots.
+3. Make a `README.md` file in root folder (this file uses Markdown format to display text, the file will be visible when people click the (?) on your pack). This file needs to contain more in-depth information about your pack and some larger sized screenshots (one with resizable mode and one with fixed mode should be good enough).
 4. Delete files that aren't required to make the pack work. For example new pack creators often leave in unchanged vanilla sprites (from the sample vanilla pack) and random photoshop files. 
-> ⚠️ If you edited a pack that was already uploaded to the hub, double check if your pack satisfies the prerequisites and then delete the related github files that may have been included when you downloaded the source pack.
+> ⚠️ If you edited a pack that was already uploaded to github, double check if your pack satisfies the prerequisites and then delete the related github files that may have been included when you downloaded the source pack.
 5. Rename your pack's folder in the form of `pack-<your-packs-name>` (e.g. `pack-dark-vanilla`). This helps us figure out what we should call the branch when we upload it to github.
 6. Add the folders and files in your pack's folder to a ZIP. Don't ZIP the pack's folder itself. It's vital you do this so we can handle your pack upload more easily. Otherwise it makes it harder to check if the pack is good to go with our script.
                <p align="center"> 
