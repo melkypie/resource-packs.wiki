@@ -33,17 +33,17 @@
 3. Make a `README.md` file in root folder (this file uses Markdown format to display text, the file will be visible when people click the (?) on your pack). This file should contain more in-depth information about your pack and some larger sized screenshots.
 > ⚠️ If you edited a pack that was already uploaded to the hub, double check if your pack satisfies the prerequisites and then delete the related github files that may have been included when you downloaded the source pack.
 
-4. Fork the resource-packs project, **make sure you UNTICK** `Copy master branch only` 
+4. Fork the [melkypie/resource-packs](https://github.com/melkypie/resource-packs) project, **make sure you UNTICK** "Copy the `master` branch only" 
     <details>
         <summary>How to fork the project</summary>
-        i. Click the fork button 
-            <p align="center">
-            <img width="500" src="https://i.imgur.com/azNgD3K.png">
-            </p>
-        ii. Untick "Copy master branch only"
-            <p align="center">
-            <img height="500" src="https://i.imgur.com/9VCir9r.png">
-            </p>
+        i. Click the fork button on the melkypie/resource-packs project page. 
+        <p align="center">
+        <img width="500" src="https://i.imgur.com/azNgD3K.png">
+        </p>
+        ii. Untick "Copy the `master` branch only". This step is important so you can add your branch based off of the pack-empty branch. If you only copy the master branch, your pull request will be not merge-able.
+        <p align="center">
+        <img height="500" src="https://i.imgur.com/9VCir9r.png">
+        </p>
     </details>
 
 5. In GitHub Desktop (make sure you're logged in), clone your fork locally. This will create a local path in your File Explorer (if you have never used GitHub Desktop, it will create a folder in Documents, but you can specify the path to any empty folder).
