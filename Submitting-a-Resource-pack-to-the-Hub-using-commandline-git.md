@@ -24,7 +24,7 @@
     Example:
     ```properties
     displayName=Flatscape
-    compatibleVersion=1.1.2
+    compatibleVersion=1.4.4
     author=melky
     tags=simple,modern,smooth
     ```
