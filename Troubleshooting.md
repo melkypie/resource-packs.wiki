@@ -1,0 +1,41 @@
+# Frequently Asked Questions
+
+### How do I create/edit my own resource pack?
+Please check out [[Creating your own resource pack]].
+
+### My pack's tab icons are misaligned?
+Disable the Interface Styles plugin, or set its `Gameframe` setting to `Default`. Then restart the plugin.
+
+<img src="https://i.imgur.com/nMDrW7e.png">
+
+You can use the Interface Styles plugin in tandem with packs from this plugin so you can use High Detail menu and/or Health Bars. Enable the Resource packs' plugin first, then enable the Interface Styles plugin second (with your desired settings already ticked).
+
+### The Resource packs hub/side bar is stuck on "Loading..."
+Delete `%userprofile%/.runelite/resource-packs-repository` (copy and paste that into your File Explorer to find the folder quickly) and see if that fixes the plugin. It's a somewhat common issue whenever the packs/runelite/plugin gets updated. 
+
+>⚠️ If you also have a custom pack (or any folder that does not match what is on github) in the `.runelite/resource-packs-repository` folder, it can cause issues when the plugin tries to load installed packs into that folder. Sometimes users delete or modify an existing downloaded pack, and it can cause problems with the sidebar. The plugin overwrites what is in that folder with the latest revision whenever the client restarts.
+
+### My game UI is blacked out or has a weird color all over it!
+Disable the Experimental options in the Resource packs plugin settings. There's a setting that's likely recolouring your chosen pack.
+
+<img src="https://i.imgur.com/HAq3k9S.png">
+
+### How do I make my transparent chatbox more opaque? How did this streamer got their transparent chatbox so dark?
+Install the ChatboxOpacity plugin by Trevor; on the Plugin Hub. Most streamers have the setting cranked all the day down.
+
+### My mouse click is all weird!
+The pack likely has a custom mouse click sprite. You can disable/enable this (and other stuff) in the plugin settings.
+
+<img src="https://i.imgur.com/pl1NcP7.png">
+
+### Why is the plugin not using the packs I installed?
+Go into the Resource packs settings and set `Use resource pack` to `Hub`. Then restart the plugin.
+
+### Why are the (quest, collection log, settings etc.) tabs flickering?
+The plugin is only compatible with RuneLite. Other clients will have major bugs with recent resource packs. 
+
+### This sprite or UI element is not working!
+If you find a bug or have an issue with the plugin feel free to submit a new issue, or even make a pull request with the fix.
+
+### Why is my pack not updated? 
+Go into the Resource packs hub and click "Update" on the relevant installed pack so the plugin can download the most current version of the pack. Restarting the client should also fix the issue.
