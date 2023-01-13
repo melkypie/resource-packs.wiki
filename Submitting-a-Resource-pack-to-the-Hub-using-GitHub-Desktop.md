@@ -8,7 +8,7 @@
 	 - 🚫Just the chatbox or inventory background changed (i.e. your pack contains just a few unique files)
 	 - 🚫Packs that are just mix of other packs that are already available
  - If you have taken any assets from other packs, please make sure the pack creator is fine with you using them in your pack.
- - Your pack should not contain any sprites that are not modified or any other files that are not required for the pack to work.
+ - ⚠️Your pack should not contain any sprites that are not modified or any other files that are not required for the pack to work.
  - Have a github account and [GitHub Desktop](https://desktop.github.com/) installed
 
 ### Steps
@@ -31,6 +31,8 @@
     </details>
 2. Make an `icon.png` file (dimensions are 224x147) in root folder.
 3. Make a `README.md` file in root folder (this file uses Markdown format to display text, the file will be visible when people click the (?) on your pack). This file should contain more in-depth information about your pack and some larger sized screenshots.
+> ⚠️ If you edited a pack that was already uploaded to the hub, double check if your pack satisfies the prerequisites and then delete the related github files that may have been included when you downloaded the source pack.
+
 4. Fork the resource-packs project, **make sure you UNTICK** `Copy master branch only` 
     <details>
         <summary>How to fork the project</summary>
