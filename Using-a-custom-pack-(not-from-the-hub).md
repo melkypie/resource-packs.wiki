@@ -1,4 +1,5 @@
-(For people who want to have a custom made pack and not the ones from the hub)
+>For people who want to have a custom made pack and not the ones from the hub
+
 1. Add the plugin from the runelite [plugin-hub](https://github.com/runelite/runelite/wiki/Information-about-the-Plugin-Hub)
 2. Download a resource pack from [Resource packs hub](https://github.com/melkypie/resource-packs/wiki/Resource-packs-hub) or grab the [sample-vanilla](https://github.com/melkypie/resource-packs/archive/sample-vanilla.zip) for creating your own
 3. Extract the .zip file you downloaded to a suitable location (do not use %userprofile%/.runelite/resource-packs-repository)
