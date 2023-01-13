@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-### How do I create/edit my own resource pack?
+### How do I create/edit my own resource pack? Can I change this UI element?
 Please check out [[Creating your own resource pack]].
 
 ### My pack's tab icons are misaligned?
