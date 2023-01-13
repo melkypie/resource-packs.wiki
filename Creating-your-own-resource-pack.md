@@ -6,9 +6,10 @@
 > The plugin overwrites what's in the folder whenever runelite, the plugin or even the packs themselves get updated.
 3. To apply it, follow the guide on [[Using a custom pack (not from the hub)]]
 
-# Frequently Asked Questions
 
 > Feel free to join the [discord](https://discord.com/invite/DsDhUz4NNN)'s #creation channel for feedback or to share your work-in-progress.
+
+# Frequently Asked Questions
 
 ### I want to edit just my inventory background (or some other sprite), how do I go about doing it?
 
