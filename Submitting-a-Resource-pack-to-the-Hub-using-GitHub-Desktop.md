@@ -12,12 +12,14 @@
  - Have a github account and [GitHub Desktop](https://desktop.github.com/) installed
 
 ### Steps
+
+> ⚠️ Please DO NOT neglect these first three steps. More often than not, new pack creators leave these details unchanged from the pack they yoinked and we have to manually change them. You can edit the pack.properties, color.properties and README.md in any text editor like Notepad or VS Code.
 1. Fill out your `pack.properties` file and place it in the root folder (the folder which contains all your folders to sprites).
     <details>
         <summary>pack.properties</summary>
 
     - `displayName` - this is a human friendly name of your pack, that will be visible in the hub
-    - `compatibleVersion` - version of plugin your pack is compatible with (this was its inteded use but we will accept the pack if you want to just use this as your own versioning system)
+    - `compatibleVersion` - version of plugin your pack is compatible with (1.4.4)
     - `author` - name of the pack creator
     - `tags` - these will be used when people search for packs to display your pack (your pack's name is already a tag, so no need to add it here)
 
@@ -29,8 +31,8 @@
     tags=simple,modern,smooth
     ```
     </details>
-2. Make an `icon.png` file (dimensions are 224x147) in root folder.
-3. Make a `README.md` file in root folder (this file uses Markdown format to display text, the file will be visible when people click the (?) on your pack). This file should contain more in-depth information about your pack and some larger sized screenshots.
+2. Make an `icon.png` file (dimensions are 224x147) in root folder. Please make the icon representative of what the pack would look like.
+3. Make a `README.md` file in root folder (this file uses Markdown format to display text, the file will be visible when people click the (?) on your pack). **This file should contain more in-depth information about your pack and some larger sized screenshots of your pack.**
 > ⚠️ If you edited a pack that was already uploaded to the hub, double check if your pack satisfies the prerequisites and then delete the related github files that may have been included when you downloaded the source pack.
 
 4. Fork the [melkypie/resource-packs](https://github.com/melkypie/resource-packs) project, **make sure you UNTICK** "Copy the `master` branch only". 
