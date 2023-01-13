@@ -1,14 +1,14 @@
 # How to download preexisting packs from the Resource pack's hub
 
-> ⚠️ Fiddling around with the `.runelite/resource-packs-repository` folder tends to break the plugin. A quarter of the time when people get the "Loading..." error is because they tried editing packs within the resource-packs-repository folder and when the plugin/client reloads, it gets overwritten , or worse yet corrupts the folder. Hence we recommend downloading packs directly off of GitHub to work with.
+>⚠️ Fiddling around with the `.runelite/resource-packs-repository` folder tends to break the plugin. A quarter of the time when people get the "Loading..." error is because they tried editing packs within the resource-packs-repository folder and when the plugin/client reloads, it gets overwritten , or worse yet corrupts the folder. Hence we recommend downloading packs directly off of GitHub to work with.
 
-Click the little (?) button on the Resource packs hub. It will directly bring you to the pack's GitHub page.
+1. Click the little (?) button on the Resource packs hub. It will directly bring you to the pack's GitHub page.
  
-<img src="https://i.imgur.com/0iBy9Bk.png">
+   <img src="https://i.imgur.com/0iBy9Bk.png">
  
-Then you can click the green "Code" button and download the pack as a ZIP file.
+2. Click the green "Code" button and download the pack as a ZIP file.
 
-<img src="https://i.imgur.com/lNJ3uRO.png">
+   <img src="https://i.imgur.com/lNJ3uRO.png">
 
 # [OLD] Packs available in resource packs hub
 > ⚠️ Most of these pack downloads are outdated and/or lack features that packs on the Resource pack hub have. It is recommended to use packs that are updated to v1.4.4. 
