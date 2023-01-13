@@ -1,7 +1,8 @@
 1. Download the [sample-vanilla](https://github.com/melkypie/resource-packs/archive/sample-vanilla.zip) or any other [resource pack](https://github.com/melkypie/resource-packs/wiki/Resource-packs-hub) you want to modify
 2. Edit the images while keeping the image sizes, folder and file structure the same.  
-**DO NOT PUT OR EDIT YOUR RESOURCE PACK INSIDE .runelite/resource-packs-repository OR IT WILL GET DELETED.**
-3. To apply it follow the guide on [[Using a custom pack (not from the hub)]]
+>⚠️**DO NOT PUT OR EDIT YOUR RESOURCE PACK INSIDE `.runelite/resource-packs-repository` OR IT WILL GET DELETED.** 
+> The plugin overwrites what's in the folder whenever runelite, the plugin or even the packs themselves get updated.
+3. To apply it, follow the guide on [[Using a custom pack (not from the hub)]]
 
 # FAQ
 
@@ -9,7 +10,7 @@
 
 Follow the guide above and then edit the `resizable_mode/side_panel_background.png` or `fixed_mode/side_panel_background.png` (depending on what you use) while deleting everything else and just leaving the files you edited (even folders)
 
-**Note:** The resizable mode transparent background (Resizable - Modern layout) is not changeable as it is not a sprite and is just a color with opacity set.
+**Note:** The resizable mode transparent background (Resizable - Modern layout) is not changeable as it uses `dialog/background_brighter.png` and that changes a lot of other UI elements. You can't change the opacity either, only the color and the used texture. 
 
 ## Is it possible to change the size or positioning of the sprite?
 
@@ -27,9 +28,9 @@ Yes you can freely delete any of the sprites or their folders. In fact it is bes
 
 ## How do I submit my pack to the resource packs hub?
 
-The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and ask me about it. Check pinned messages in #creation.
+The best way to do that is to fork the plugin, make a branch containing your new pack and make a pull request. Check [[the wiki's guide on how to do by using GitHub Desktop|Submitting a Resource pack to the Hub using GitHub Desktop]].
 
-If you do not want to use discord, you can submit an issue to the repo to create a branch to which you can make a pull request for your resource pack. Check [the wiki's guide on how to do so.](https://github.com/melkypie/resource-packs/wiki/Submitting-a-Resource-pack-to-the-Hub-using-GitHub-Desktop)
+The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and upload your pack as a .zip in #creation. Please check the [[wiki's guide on how to ZIP your pack|Submitting a Resource pack to the Hub by uploading a .zip to discord (not recommended)]] to make it easier to upload.
 
 ## Why can this X sprite not be changed?
 
