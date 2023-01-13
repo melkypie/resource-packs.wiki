@@ -12,7 +12,7 @@
  - Have a github account and [GitHub Desktop](https://desktop.github.com/) installed
 
 ### Steps
-1. Fill out your `pack.properties` file and place it in the root folder (the folder which contains all your folders to sprites)
+1. Fill out your `pack.properties` file and place it in the root folder (the folder which contains all your folders to sprites).
     <details>
         <summary>pack.properties</summary>
 
@@ -33,7 +33,7 @@
 3. Make a `README.md` file in root folder (this file uses Markdown format to display text, the file will be visible when people click the (?) on your pack). This file should contain more in-depth information about your pack and some larger sized screenshots.
 > ⚠️ If you edited a pack that was already uploaded to the hub, double check if your pack satisfies the prerequisites and then delete the related github files that may have been included when you downloaded the source pack.
 
-4. Fork the [melkypie/resource-packs](https://github.com/melkypie/resource-packs) project, **make sure you UNTICK** "Copy the `master` branch only" 
+4. Fork the [melkypie/resource-packs](https://github.com/melkypie/resource-packs) project, **make sure you UNTICK** "Copy the `master` branch only". 
     <details>
         <summary>How to fork the project</summary>
         i. Click the fork button on the melkypie/resource-packs project page. 
