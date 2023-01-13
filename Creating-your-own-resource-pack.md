@@ -26,17 +26,18 @@ No there is no way to use semi-transparent sprites as OSRS does not support them
 
 Yes you can freely delete any of the sprites or their folders. In fact it is best to do so in case Jagex changes said sprite to something different. Any sprites that will not be found in your resource pack will just use the vanilla sprite.
 
-## How do I submit my pack to the resource packs hub?
-
-The best way to do that is to fork the plugin, make a branch containing your new pack and make a pull request. Check [[the wiki's guide on how to do by using GitHub Desktop|Submitting a Resource pack to the Hub using GitHub Desktop]].
-
-The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and upload your pack as a .zip in #creation. Please check the [[wiki's guide on how to ZIP your pack|Submitting a Resource pack to the Hub by uploading a .zip to discord (not recommended)]] to make it easier to upload.
-
 ## Why can this X sprite not be changed?
 
 Most of the time it will be that said sprite was not seen anywhere in game and so it hasn't been made available for editing. If you find any such sprites, submit an issue for it to be added.
 
 Although in some other cases there could be a way to abuse editing sprites which is the reason for any safezone/PVP sprites. If you are unsure if it falls within that category you can always ask me on discord.
+
+
+## How do I submit my pack to the resource packs hub?
+
+The best way to do that is to fork the plugin, make a branch containing your new pack and make a pull request. Check [[the wiki's guide on how to do by using GitHub Desktop|Submitting a Resource pack to the Hub using GitHub Desktop]].
+
+The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and upload your pack as a .zip in #creation. Please check the [[wiki's guide on how to ZIP your pack|Submitting a Resource pack to the Hub by uploading a .zip to discord (not recommended)]] to make it easier to upload.
 
 
 
