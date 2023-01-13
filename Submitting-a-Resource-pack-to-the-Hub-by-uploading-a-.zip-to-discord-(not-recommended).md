@@ -1,5 +1,5 @@
 # Submitting your pack to resource packs hub as a .zip
-> ⚠️ Uploading your pack to discord as a .zip is **not recommended**. By making a fork of the plugin, you can control when you want to push updates to your pack. You would not have to wait for any one of the staff members to be online on discord. Pull requests for changes to packs are handled way quicker. See [[this guide|Submitting a Resource pack to the Hub using GitHub Desktop]] on how to do that.
+> ⚠️ Uploading your pack to discord as a .zip is **not recommended**. By making a pull request instead, you can control when you want to push updates to your pack. You would not have to wait for any one of the staff members to be online on discord. Pull requests for changes to packs are handled way quicker. See [[this guide|Submitting a Resource pack to the Hub using GitHub Desktop]] on how to fork the plugin and make your initial commit/pull request properly.
 
 ### Prerequisites
  - Your pack must be around 25% original. If your pack doesn't satisfy the below conditions you are still free to share the pack (as a .zip) in #creations on [discord](https://discord.com/invite/DsDhUz4NNN).
