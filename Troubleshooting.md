@@ -8,7 +8,7 @@ Disable the Interface Styles plugin, or set its `Gameframe` setting to `Default`
 
 <img src="https://i.imgur.com/nMDrW7e.png">
 
-You can use the Interface Styles plugin in tandem with packs from this plugin so you can use High Detail menu and/or Health Bars. Enable the Resource packs' plugin first, then enable the Interface Styles plugin second (with your desired settings already ticked).
+You can use the Interface Styles plugin in tandem with packs from this plugin so you can use High Detail menu and/or Health Bars. Enable the Interface Styles plugin _first_ (with your desired settings already ticked), then enable the Resource packs' plugin _second_.
 
 ### The Resource packs hub/side bar is stuck on "Loading..."
 Delete `%userprofile%/.runelite/resource-packs-repository` (copy and paste that into your File Explorer to find the folder quickly) and see if that fixes the plugin. It's a somewhat common issue whenever the packs/runelite/plugin gets updated. 
