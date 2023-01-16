@@ -68,7 +68,7 @@
 7. Click the "Show in Explorer" button in the main window, to see the directory where you cloned your fork. 
         <p align="left"> <img height="500" src="https://i.imgur.com/jj4EdEy.gif"> </p>
 8. Copy all your pack's files (sprite folders and all the other stuff) to the directory where you cloned your fork.
-9. Make a commit (bottom left, for your first commit you can just write "inital commit"). Double check to see if everything is selected for your first commit. 
+9. Make a commit (bottom left, for your first commit you can just write "added `<your pack's name>"). Double check to see if everything is selected for your first commit. 
         <p align="left"> <img height="500" src="https://i.imgur.com/f8xTPLs.png"> </p>
 10. Click "Push origin" to push the pack to your fork, and you will be prompted to create a pull request. Click "Create Pull Request" and your web browser will open a page comparing across forks.
 11. Select the `head repository` as your own fork and the `compare` as your pack's branch in your fork
