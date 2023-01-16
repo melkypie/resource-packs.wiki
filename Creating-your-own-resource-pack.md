@@ -7,7 +7,7 @@
 3. To apply it, follow the guide on [[Using a custom pack (not from the hub)]]
 
 
-> Feel free to join the [discord](https://discord.com/invite/DsDhUz4NNN)'s #creation channel for feedback or to share your work-in-progress.
+
 
 # Frequently Asked Questions
 
@@ -43,14 +43,24 @@ Most of the time it will be that said sprite was not seen anywhere in game and s
 
 Although in some other cases there could be a way to abuse editing sprites which is the reason for any safezone/PVP sprites. If you are unsure if it falls within that category you can always ask me on discord.
 
+## Tips for making a custom pack from scratch
+Using image editing software like [GIMP](https://www.gimp.org/) (which is free) or Photoshop is highly recommended. 
+
+You basically open a sprite from the sample-vanilla pack and then draw your custom sprite work on top of it in a new layer. This ensures you keep your UI element within the correct dimensions so it would work with the plugin. A lot of the skill set involved in making a new pack is just recolouring and minute pixel work for smaller sprites like skill icons or the tab stone icons.
+
+> 💡 **Pro-tip**: You can use batch processing to recolour a whole folder of sprites. This could potentially save you a whole bunch of time doing a recolour. Batch recolouring isn't perfect, so it is recommended to go in and make edits if you want to have certain UI elements to have extra clarity.
+> - [Batch edit using BIMP plugin with GIMP](https://www.youtube.com/watch?v=K_GexKOdXmg): Follow the tutorial to get BIMP installed and working on GIMP. Click on File > Batch Image Manipulation... > Add > Other GIMP procedure..., then search for "hue" to find the procedure to alter the HSV values of the sprites you want to change.
+
+See [[Using a custom pack (not from the hub)]] on how to use your custom pack. This is useful in test fitting your work-in-progress pack.
+
+> Feel free to join the [discord](https://discord.com/invite/DsDhUz4NNN)'s #creation channel for feedback or to share your work-in-progress.
+
+
+
 ## How do I submit my pack to the resource packs hub?
 
 The best way to do that is to fork the plugin, make a branch containing your new pack and make a pull request. Check [[the wiki's guide on how to do by using GitHub Desktop|Submitting a Resource pack to the Hub using GitHub Desktop]].
 
 The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and upload your pack as a .zip in #creation. Please check the [[wiki's guide on how to ZIP your pack|Submitting a Resource pack to the Hub by uploading a .zip to discord (not recommended)]] to make it easier to upload.
 
-
-
-
-
-
+> ⚠️ We will not accept packs that are just mix of other packs that are already available on the Resource packs hub (e.g. just another dark mode with some changed colour accents). Old packs on the Resource packs hub that _do_ fall into this category were grandfathered in due to their large installed bases. However, we welcome new packs that are good and sensible recolours of the vanilla UI. sgfost's _Default Nord_, Snow Monarch's _Pink Vanilla_ or Nichy's _Dark Vanilla_ are great examples of this.
