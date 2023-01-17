@@ -33,6 +33,30 @@
     </details>
 2. Make an `icon.png` file (dimensions are 224x147) in root folder. Please make the icon representative of what the pack would look like.
 3. Make a `README.md` file in root folder (this file uses Markdown format to display text, the file will be visible when people click the (?) on your pack). **This file should contain more in-depth information about your pack and some larger sized screenshots of your pack.**
+    <details>
+        <summary> README.md </summary>
+
+    - If you don't know what to put in your README, copy and paste the following template into a text editor like Notepad or VS Code and fill it with your information and screenshots.
+
+    Template:
+    ```README
+    # Name of pack (by your name here)
+
+    ![icon](paste link to icon.png here)
+
+    Theme description goes here.
+
+    ## Resizeable mode
+    ![ResizeableMode](paste link to resizablemode.png screenshot here)
+
+    ## Fixed mode
+    ![FixedMode](paste link to fixedmode.png screenshot here)
+
+    ## Credits
+    List out the people and or packs you used to make your pack. 
+    You can delete this section if you can safely say your pack is completely original work or if your pack is a recolor of Jagex's UI.
+    ```
+    </details>     
 > ⚠️ If you edited a pack that was already uploaded to the hub, double check if your pack satisfies the prerequisites and then delete the related github files that may have been included when you downloaded the source pack.
 
 4. Fork the [melkypie/resource-packs](https://github.com/melkypie/resource-packs) project, **make sure you UNTICK** "Copy the `master` branch only". 
