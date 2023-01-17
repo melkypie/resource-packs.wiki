@@ -34,6 +34,31 @@
     </details>
 2. Make an `icon.png` file (dimensions are 224x147) in root folder.
 3. Make a `README.md` file in root folder (this file uses Markdown format to display text, the file will be visible when people click the (?) on your pack). This file needs to contain more in-depth information about your pack and some larger sized screenshots (one with resizable mode and one with fixed mode should be good enough).
+    <details>
+        <summary> README.md </summary>
+
+    - If you don't know what to put in your README, copy and paste the following template into a text editor like Notepad or VS Code and fill it with your information and screenshots.
+
+    Template:
+    ```README
+    # Name of pack (by your name here)
+
+    ![icon](paste link to icon.png here)
+
+    Theme description goes here.
+
+    ## Resizeable mode
+    ![ResizeableMode](paste link to resizablemode.png screenshot here)
+
+    ## Fixed mode
+    ![FixedMode](paste link to fixedmode.png screenshot here)
+
+    ## Credits
+    List out the people and or packs you used to make your pack. 
+    You can delete this section if you can safely say your pack is completely original work or if your pack is a recolor of Jagex's UI.
+    ```
+    </details>     
+
 4. Delete files that aren't required to make the pack work. For example new pack creators often leave in unchanged vanilla sprites (from the sample vanilla pack) and random photoshop files. 
 > ⚠️ If you edited a pack that was already uploaded to github, double check if your pack satisfies the prerequisites and then delete the related github files that may have been included when you downloaded the source pack.
 5. Rename your pack's folder in the form of `pack-<your-packs-name>` (e.g. `pack-dark-vanilla`). This helps us figure out what we should call the branch when we upload it to github.
