@@ -14,7 +14,7 @@ Follow the guide above and then edit the `resizeable_mode/side_panel_background.
 
 - [YT video demonstrating how to change the inventory backgrounds using GIMP](https://www.youtube.com/watch?v=8y6JBZ2xCoI). Turn on CC for text instructions.
 
-The vanilla Resizeable mode inventory background uses a smaller sprite that they tile. So if you want your desired image to fill the inventory properly, resize your image accordingly.
+The vanilla Resizeable mode inventory background uses a smaller sprite that the game tiles. So if you want your desired image to fill the inventory properly, resize your image accordingly.
  - Resize `resizeable_mode/side_panel_background.png` to **201x276 pixels**. 
  - `fixed_mode/side_panel_background.png` is **190x261 pixels**.
 
