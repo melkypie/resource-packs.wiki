@@ -52,7 +52,8 @@ Using image editing software like [GIMP](https://www.gimp.org/) (which is free) 
 You basically open a sprite from the sample-vanilla pack and then draw your custom sprite work on top of it in a new layer. This ensures you keep your UI element within the correct dimensions so it would work with the plugin. A lot of the skill set involved in making a new pack is just recolouring and minute pixel work for smaller sprites like skill icons or the tab stone icons.
 
 > 💡 **Pro-tip**: You can use batch processing to recolour a whole folder of sprites. This could potentially save you a whole bunch of time doing a recolour. Batch recolouring isn't perfect, so it is recommended to go in and make edits if you want to have certain UI elements to have extra clarity.
-> - [Batch edit using BIMP plugin with GIMP](https://www.youtube.com/watch?v=K_GexKOdXmg): Follow the tutorial to get BIMP installed and working on GIMP. Click on File > Batch Image Manipulation... > Add > Other GIMP procedure..., then search for "hue" to find the procedure to alter the HSV values of the sprites you want to change.
+> 1. Follow the tutorial to get BIMP installed and working on GIMP: [Batch edit using BIMP plugin with GIMP](https://www.youtube.com/watch?v=K_GexKOdXmg)
+> 2. Click on File > Batch Image Manipulation... > Add > Other GIMP procedure..., then search for "hue" to find the procedure to alter the HSV values of the sprites you want to change.
 
 See [[Using a custom pack (not from the hub)]] on how to use your custom pack. This is useful in test fitting your work-in-progress pack.
 
