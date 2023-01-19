@@ -3,17 +3,22 @@
 ### How do I create/edit my own resource pack? Can I change this UI element?
 Please check out [[Creating your own resource pack]].
 
+### Why did my pack change?!
+The pack's creator likely pushed new changes to their pack. If you don't like the changes, feel free to join the discord and leave your feedback (or add an upvote to similar feedback) in the #feedback channel.
+
+In the meantime, there are a lot of other packs on offer in the Resource packs hub, many that are likely similar to the pack you used to use.
+
+### The Resource packs hub/side bar is stuck on "Loading..."
+Delete `%userprofile%/.runelite/resource-packs-repository` (copy and paste that into your File Explorer to find the folder quickly) and see if that fixes the plugin. It's a somewhat common issue whenever the packs/runelite/plugin gets updated. 
+
+>⚠️ If you also have a custom pack (or any folder that does not match what is on github) in the `.runelite/resource-packs-repository` folder, it can cause issues when the plugin tries to load installed packs into that folder. Sometimes users delete or modify an existing downloaded pack, and it can cause problems with the sidebar. The plugin overwrites what is in that folder with the latest revision whenever the client restarts.
+
 ### My pack's tab icons are misaligned?
 Disable the Interface Styles plugin, or set its `Gameframe` setting to `Default`. Then restart the plugin.
 
 <img src="https://i.imgur.com/nMDrW7e.png">
 
 You can use the Interface Styles plugin in tandem with packs from this plugin so you can use High Detail menu and/or Health Bars. Enable the Interface Styles plugin _first_ (with your desired settings already ticked), then enable the Resource packs' plugin _second_.
-
-### The Resource packs hub/side bar is stuck on "Loading..."
-Delete `%userprofile%/.runelite/resource-packs-repository` (copy and paste that into your File Explorer to find the folder quickly) and see if that fixes the plugin. It's a somewhat common issue whenever the packs/runelite/plugin gets updated. 
-
->⚠️ If you also have a custom pack (or any folder that does not match what is on github) in the `.runelite/resource-packs-repository` folder, it can cause issues when the plugin tries to load installed packs into that folder. Sometimes users delete or modify an existing downloaded pack, and it can cause problems with the sidebar. The plugin overwrites what is in that folder with the latest revision whenever the client restarts.
 
 ### My game UI is blacked out or has a weird color all over it!
 Disable the Experimental options in the Resource packs plugin settings. There's a setting that's likely recolouring your chosen pack.
