@@ -62,7 +62,7 @@
 4. Delete files that aren't required to make the pack work. For example new pack creators often leave in unchanged vanilla sprites (from the sample vanilla pack) and random photoshop files. 
 > ⚠️ If you edited a pack that was already uploaded to github, double check if your pack satisfies the prerequisites and then delete the related github files that may have been included when you downloaded the source pack.
 5. Rename your pack's folder in the form of `pack-<your-packs-name>` (e.g. `pack-dark-vanilla`). This helps us figure out what we should call the branch when we upload it to github.
-6. Add the folders and files in your pack's folder to a ZIP. Don't ZIP the pack's folder itself. It's vital you do this so we can handle your pack upload more easily. Otherwise it makes it harder to check if the pack is good to go with our script.
+6. Add the folders and files in your pack's folder to a ZIP. Don't ZIP the pack's folder itself. It's vital you do this so we can handle your pack upload more easily. Otherwise it makes it harder to check with out script if the pack is good to go.
                <p align="center"> 
                <img height="600" src="https://i.imgur.com/UEGgpJg.gif">
                </p>
