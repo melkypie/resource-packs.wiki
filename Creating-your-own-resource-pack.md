@@ -42,7 +42,7 @@ However, you cannot change NPC dialog text colors.
 
 ### Why can this X sprite not be changed?
 
-Most of the time it will be that said sprite was not seen anywhere in game and so it hasn't been made available for editing. If you find any such sprites, submit an issue for it to be added.
+Most of the time it will be that said sprite was not seen anywhere in game and so it hasn't been made available for editing. If you find any such sprites, submit an issue for it to be added. To make our jobs easier, please include a screenshot of the missing sprite, and/or explain where the sprite is used (thanks in advance).
 
 Although in some other cases there could be a way to abuse editing sprites which is the reason for any safezone/PVP sprites. If you are unsure if it falls within that category you can always ask me on discord.
 
