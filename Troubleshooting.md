@@ -9,7 +9,11 @@ The pack's creator likely pushed new changes to their pack. If you don't like th
 In the meantime, there are a lot of other packs on offer in the Resource packs hub, many that are likely similar to the pack you used to use.
 
 ### The Resource packs hub/side bar is stuck on "Loading..."
-Delete `%userprofile%/.runelite/resource-packs-repository` (copy and paste that into your File Explorer to find the folder quickly) and see if that fixes the plugin. It's a somewhat common issue whenever the packs/runelite/plugin gets updated. 
+1. First uninstall the Resource packs plugin. 
+2. Delete `%userprofile%/.runelite/resource-packs-repository` (copy and paste that into your File Explorer to find the folder quickly, for good measure delete the whole `resource-packs-repository` folder) 
+3. Restart RuneLite then reinstall the plugin.
+
+Hopefully that fixes the plugin. It's a somewhat common issue whenever the packs/runelite/plugin gets updated. 
 
 >⚠️ If you also have a custom pack (or any folder that does not match what is on github) in the `.runelite/resource-packs-repository` folder, it can cause issues when the plugin tries to load installed packs into that folder. Sometimes users delete or modify an existing downloaded pack, and it can cause problems with the sidebar. The plugin overwrites what is in that folder with the latest revision whenever the client restarts.
 
