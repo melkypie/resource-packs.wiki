@@ -8,7 +8,7 @@
 	 - 🚫Just the chatbox or inventory background changed (i.e. your pack contains just a few unique files)
 	 - 🚫Packs that are just mix of other packs that are already available
  - If you have taken any assets from other packs, please make sure the pack creator is fine with you using them in your pack.
- - ⚠️ Your pack should not contain any sprites that are not modified or any other files that are not required for the pack to work. Most new pack creators accidentally leave in Photoshop files or leave in whole unchanged folders from the sample-vanilla pack. We require you to removes these before submitting.
+ - ⚠️ Your pack should not contain any sprites that are not modified or any other files that are not required for the pack to work. Most new pack creators accidentally leave in Photoshop files or leave in whole unchanged folders from the sample-vanilla pack. We require you to remove these before submitting.
  - Have a github account and [GitHub Desktop](https://desktop.github.com/) installed
 
 ### Steps
