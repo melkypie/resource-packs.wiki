@@ -10,12 +10,12 @@ In the meantime, there are a lot of other packs on offer in the Resource packs h
 
 ### The Resource packs hub/side bar is stuck on "Loading..."
 1. First uninstall the Resource packs plugin. 
-2. Delete `%userprofile%/.runelite/resource-packs-repository` (copy and paste that into your File Explorer to find the folder quickly, for good measure delete the whole `resource-packs-repository` folder) 
+2. Delete `%userprofile%\.runelite\resource-packs-repository` (copy and paste that into your File Explorer to find the folder quickly, for good measure delete the whole `resource-packs-repository` folder) 
 3. Restart RuneLite then reinstall the plugin.
 
 Hopefully that fixes the plugin. It's a somewhat common issue whenever the packs/runelite/plugin gets updated. 
 
->⚠️ If you also have a custom pack (or any folder that does not match what is on github) in the `.runelite/resource-packs-repository` folder, it can cause issues when the plugin tries to load installed packs into that folder. Sometimes users delete or modify an existing downloaded pack, and it can cause problems with the sidebar. The plugin overwrites what is in that folder with the latest revision whenever the client restarts.
+>⚠️ If you also have a custom pack (or any folder that does not match what is on github) in the `.runelite\resource-packs-repository` folder, it can cause issues when the plugin tries to load installed packs into that folder. Sometimes users delete or modify an existing downloaded pack, and it can cause problems with the sidebar. The plugin overwrites what is in that folder with the latest revision whenever the client restarts.
 
 ### My pack's tab icons are misaligned?
 Disable the Interface Styles plugin, or set its `Gameframe` setting to `Default`. Then restart the Resource packs plugin.
