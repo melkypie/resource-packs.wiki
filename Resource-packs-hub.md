@@ -10,6 +10,8 @@
 
    <img src="https://i.imgur.com/lNJ3uRO.png">
 
+3. Extract the ZIP file's contents to be able to edit/use the pack you downloaded.
+
 # [OLD] Packs available in resource packs hub
 > ⚠️ Most of these pack downloads are outdated and/or lack features that packs on the Resource pack hub have. It is recommended to use packs that are updated to v1.4.4. 
 > The best way to download packs is by going to the pack's GitHub page (outlined above).
