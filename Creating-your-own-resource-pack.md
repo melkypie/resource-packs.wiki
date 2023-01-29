@@ -63,7 +63,7 @@ See [[Using a custom pack (not from the hub)]] on how to use your custom pack. T
 
 ## How do I submit my pack to the resource packs hub?
 
-The best way to do that is to fork the plugin, make a branch containing your new pack and make a pull request. Check [[the wiki's guide on how to do by using GitHub Desktop|Submitting a Resource pack to the Hub using GitHub Desktop]].
+The best way to do that is to fork the plugin, make a branch containing your new pack and make a pull request. Check [[the wiki's guide on how to do that by using GitHub Desktop|Submitting a Resource pack to the Hub using GitHub Desktop]].
 
 The easiest way is to come to the [discord](https://discord.com/invite/DsDhUz4NNN) and upload your pack as a .zip in #creation. Please check the [[wiki's guide on how to ZIP your pack|Submitting a Resource pack to the Hub by uploading a .zip to discord (not recommended)]] to make it easier to upload.
 
