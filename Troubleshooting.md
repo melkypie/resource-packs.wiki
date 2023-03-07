@@ -32,10 +32,13 @@ Disable the Experimental options in the Resource packs plugin settings. There's 
 ### How do I make my transparent chatbox more opaque? How did this streamer got their transparent chatbox so dark?
 Install the ChatboxOpacity plugin by Trevor; on the Plugin Hub. Most streamers have the setting cranked all the day down.
 
+### The Resource packs hub/sidebar disappeared! How do I hide the paintbrush icon in the sidebar?
+Disable or enable the `Hide side panel button` in the plugin settings.
+
 ### My mouse click is all weird!
 The pack likely has a custom mouse click sprite. You can disable/enable this (and other stuff) in the plugin settings.
 
-<img src="https://i.imgur.com/pl1NcP7.png">
+<img src="https://i.imgur.com/DqiETX4.png">
 
 ### Why is the plugin not using the packs I installed?
 Go into the Resource packs settings and set `Use resource pack` to `Hub`. Then restart the plugin.
