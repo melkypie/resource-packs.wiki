@@ -19,14 +19,14 @@
         <summary>pack.properties</summary>
 
     - `displayName` - this is a human friendly name of your pack, that will be visible in the hub
-    - `compatibleVersion` - version of plugin your pack is compatible with (1.4.5)
+    - `compatibleVersion` - version of plugin your pack is compatible with (e.g. 1.4.8)
     - `author` - name of the pack creator
     - `tags` - these will be used when people search for packs to display your pack (your pack's name is already a tag, so no need to add it here)
 
     Example:
     ```properties
     displayName=Flatscape
-    compatibleVersion=1.4.4
+    compatibleVersion=1.4.7
     author=melky
     tags=simple,modern,smooth
     ```
