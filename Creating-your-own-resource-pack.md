@@ -20,6 +20,8 @@ The vanilla Resizeable mode inventory background uses a smaller sprite that the 
 
 **Note:** The resizable mode transparent background (Resizable - Modern layout) is not changeable as it uses `dialog\background_brighter.png` and that changes a lot of other UI elements. You can't change the opacity either, only the color and the used texture. 
 
+If you want to edit some other sprite and are unsure which folder said sprite is located, feel free to join the Resource packs discord's #creation channel and ask.
+
 ### Is it possible to change the size or positioning of the sprite?
 
 Changing the size may result in unwanted consequences as the sprite being stretched out/squished but some sprites adjust to it well, so it is a matter of experimenting with the specific sprite.
