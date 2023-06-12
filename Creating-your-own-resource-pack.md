@@ -10,13 +10,14 @@
 
 ### I want to edit just my inventory background (or some other sprite), how do I go about doing it?
 
-Follow the guide above and then edit the `resizeable_mode\side_panel_background.png` or `fixed_mode\side_panel_background.png` (depending on what you use) while deleting everything else and just leaving the files you edited (even folders). 
+1. Follow the guide above and then edit the `resizeable_mode\side_panel_background.png` and/or `fixed_mode\side_panel_background.png` (depending on what you use). 
+> 💡 The vanilla Resizeable mode inventory background uses a smaller sprite that the game tiles. So if you want your desired image to fill the inventory properly, resize your image accordingly.
+> - Resize `resizeable_mode\side_panel_background.png` to **201x276 pixels**. 
+> - For reference, `fixed_mode\side_panel_background.png` is **190x261 pixels**.
 
-- [YT video demonstrating how to change the inventory backgrounds using GIMP](https://www.youtube.com/watch?v=8y6JBZ2xCoI). Turn on CC for text instructions.
+2. Delete any unedited sprites and unused folders. Just leave the folders containing the sprites you did change. For example, if you only changed the inventory backgrounds, your pack should only have two folders; `resizeable_mode` and `fixed_mode`. Deleting unedited folders & sprites ensures you will be using the newest vanilla UI elements provided by Jagex.
 
-The vanilla Resizeable mode inventory background uses a smaller sprite that the game tiles. So if you want your desired image to fill the inventory properly, resize your image accordingly.
- - Resize `resizeable_mode\side_panel_background.png` to **201x276 pixels**. 
- - `fixed_mode\side_panel_background.png` is **190x261 pixels**.
+[YT video demonstrating how to change the inventory backgrounds using GIMP](https://www.youtube.com/watch?v=8y6JBZ2xCoI). Turn on CC for text instructions.
 
 **Note:** The resizable mode transparent background (Resizable - Modern layout) is not changeable as it uses `dialog\background_brighter.png` and that changes a lot of other UI elements. You can't change the opacity either, only the color and the used texture. 
 
