@@ -49,11 +49,13 @@ The plugin is only compatible with RuneLite. Other clients will have major bugs 
 ### This sprite or UI element is not working! The plugin is not working as intended!
 If you find a bug or have an issue with the plugin feel free to submit a new issue, or even make a pull request with the fix.
 
->#### 💡How to write helpful issues to get your sprite added sooner
 >* [Guide on how to create a new issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
+>* If the plugin is not working as intended, please share what plugin hub plugins you have installed and share other relevant installation information (your OS, whether you use RuneLite profiles, whether you edited packs, the time where you first started having issues etc.)
+
+>#### 💡How to write helpful issues to get your sprite added sooner
 >* Request one type of missing sprite per issue. For example, you can request a border to be added, but don't ask for a border _and_ new spells to be added within the same issue. They should be separate issues so we can keep track of all your requests.
 >* Provide screenshots of the location of the missing sprites(s). We can't use the Widget Inspector to get the SpriteID(s) if we don't know _where_ the missing sprite is. Recently Jagex uses sprites that may be identical to other sprites, but they have completely different SpriteIDs. 
->* If the plugin is not working as intended, please share what plugin hub plugins you have installed and share other relevant installation information (your OS, whether you use RuneLite profiles, whether you edited packs, the time where you first started having issues etc.).
+
 
 ### Why is my pack not updated? 
 Go into the Resource packs hub and click "Update" on the relevant installed pack so the plugin can download the most current version of the pack. Restarting the client should also fix the issue.
