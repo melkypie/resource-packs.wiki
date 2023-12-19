@@ -66,4 +66,4 @@
                <p align="center"> 
                <img height="600" src="https://i.imgur.com/UEGgpJg.gif">
                </p>
-7. Upload your .zip in #creations on [discord](https://discord.com/invite/DsDhUz4NNN) and @Nicky#0001. When they are online, they'll review your pack.
+7. Upload your .zip in #creations on [discord](https://discord.com/invite/DsDhUz4NNN) and @nchy. When they are online, they'll review your pack.
