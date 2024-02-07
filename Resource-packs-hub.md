@@ -15,6 +15,7 @@
 # [OLD] Packs available in resource packs hub
 > ⚠️ Most of these pack downloads are outdated and/or lack features that packs on the Resource pack hub have. It is recommended to use packs that are updated to at least v1.4.4. 
 > The best way to download packs is by going to the pack's GitHub page (outlined above).
+> Packs that wouldn't qualify for the hub are posted in #shared-packs in the [discord](https://discord.com/invite/DsDhUz4NNN). Examples being sprites to change just spell books, sprites to just change the minimap, inventory background, button colors, ironman xp orb sprites etc.
 
 - [Flatscape](https://github.com/melkypie/resource-packs/tree/pack-flatscape) ([Download](https://github.com/melkypie/resource-packs/archive/pack-flatscape.zip))
 
