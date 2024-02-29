@@ -94,7 +94,7 @@
 8. Copy all your pack's files (sprite folders and all the other stuff) to the directory where you cloned your fork.
 9. Make a commit (bottom left, for your first commit you can just write "added `<your pack's name>`"). Double check to see if everything is selected for your first commit. 
         <p align="left"> <img height="500" src="https://i.imgur.com/f8xTPLs.png"> </p>
-10. Click "Push origin" to push the pack to your fork, and you will be prompted to create a pull request. Click "Create Pull Request" and your web browser will open a page comparing across forks.
+10. Click "Publish branch" (or "Push origin") to upload the pack to your fork, and you will be prompted to create a pull request. Click "Create Pull Request" and your web browser will open a page comparing across forks.
 11. Select the `head repository` as your own fork and the `compare` as your pack's branch in your fork
 12. Select the `base repository` as `melkypie/resource-packs` and the `base` as `pack-empty` branch (We will create a new branch for you in the main repository after you submit your pull request and edit it in) 
         <p align="left"> <img src="https://i.imgur.com/nZlcPjA.gif"> </p>
