@@ -13,7 +13,7 @@
 
 ### Steps
 
-> ⚠️ Please DO NOT neglect these first three steps. More often than not, new pack creators leave these details unchanged from the pack they yoinked and we have to manually change them. You can edit the pack.properties, color.properties and README.md in any text editor like Notepad or VS Code.
+> ⚠️ Please DO NOT neglect these first three steps. More often than not, new pack creators leave these details unchanged from the pack they yoinked and we have to manually change them. You can edit the pack.properties, overrides.toml and README.md in any text editor like Notepad or VS Code.
 1. Fill out your `pack.properties` file and place it in the root folder (the folder which contains all your folders to sprites).
     <details>
         <summary>pack.properties</summary>
